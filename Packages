@@ -1,3 +1,19 @@
+Package: com.jjlulz.26extras
+Version: 0.1-release
+Architecture: iphoneos-arm
+Maintainer: jjlulz
+Installed-Size: 96
+Depends: mobilesubstrate, firmware (>= 12.0), firmware (<< 13.0)
+Filename: debs/com.jjlulz.26extras_0.1-release_iphoneos-arm.deb
+Size: 22062
+MD5sum: 962f85e63637b0a0fa81d3968619a8ba
+SHA1: 8186c1a4bd52fa81c230bc173267e18f944c2672
+SHA256: f12c08cbcdbf98b6277413b243224d203c3322ca4690024654276cafe87f99c6
+Section: Tweaks
+Description: Liquid-glass style HUD, Control Center, tab bar and lock clock for iOS 12 (A8-friendly)
+Author: jjlulz
+Name: 26Extras
+
 Package: com.jjlulz.ampere
 Version: 1.0.0
 Architecture: iphoneos-arm
