@@ -1,29 +1,29 @@
-Origin: jjlulz
-Label: jjlulz
+Origin: jjlulz :3
+Label: jjlulz :3
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: jjlulz's iOS 12 tweak remakes
-Date: Sun, 13 Dec 2026 02:30:22 +0000
+Date: Sun, 13 Dec 2026 13:16:36 +0000
 MD5Sum:
  bffda49f0f24451f8d7d27fec5cb8e77             8480 Packages
  d0f148f2ac560b765f930d1aea483f9c             2805 Packages.bz2
- 21b151fbf373c40987b1de806607c09e             2732 Packages.gz
- fbfd3d4a7e7e1d1eeeb6edd2e4636d77              196 Release
+ ce969b155c7c4bf6d918d98b0b35c4dd             2732 Packages.gz
+ abe0ff79b9e8ff6cf84e4dd4bc76ba8e              202 Release
 SHA1:
  4748e284f1a222cf9fd61139f4fb4be461f02447             8480 Packages
  3a5c405646e08ab35d4c9457cc4a7de976eb5155             2805 Packages.bz2
- 7b6381f134d9284041912954ad29c82cbd0c6552             2732 Packages.gz
- c3a00da5439fe904520b35e4beb75498afdd4c37              196 Release
+ c7ad02c416a025e72ed094e77bb2fce13213741f             2732 Packages.gz
+ 61122ceb608fc5b91b53dcae1212dda8b4ba474f              202 Release
 SHA256:
  18062dd6d4e38d24b22f9f0f3af2a0ee248372ce79eb4ccf5561d7bb98fdd483             8480 Packages
  2e3ea0e63aa7b1a4f3e56687afbbf76af32001dcc1b2eb8776921ce548ce1aaf             2805 Packages.bz2
- a0a7972618c2caf9c939245381606c850f8dc046482278275bbd3ea78c77b35c             2732 Packages.gz
- 46b068e6aef1b4580cc2f6fbae8870f85714b642664267fe72c08ab285a8f104              196 Release
+ 1f405fb88a66db0c310a461629a215587a1521e516e48b7e1eb6dccecfa23b27             2732 Packages.gz
+ f3a2389eae979d45dc9835bc3ef7da8f3a837ab30849ca855a6b708fb96542cc              202 Release
 SHA512:
  d68146c5b2a2f62e90145df783e1417c8690b2687e8408c53fb867730181431f50f80d3f023e4302b6b0f2727bfcfbbc6acbd3b9faaa6be8dd7bad4d67206586             8480 Packages
  18d507ef47a0ae8c397b0b18a7c8c7664e04abfc381e6d9b00fff532165bdd229135cfba32f08952c353540068317e7681d66d6bd85f781fe51f47ecfb7094b5             2805 Packages.bz2
- d84b448f46e5bc447ea7a93ef2cb1c2ef1d151759c7a682ec9243c836f7454adc37d657b51ce52f760fa7cf9422b2076851915ecdf21065022599febb67c95b8             2732 Packages.gz
- 1a86c1ebcbe569116368318c4988fa8433f9165ef70a176eb99899160d10381f663585ce3a620aaa261f0d4c27f2320a2d517b42c0c79569967f25f87432b3dd              196 Release
+ a4162bcd73695e0bdc72caa113aab232ff60972f789520ea7946b2e5722747a39d9410f8b77054c1c5eda419a7daf00bd9007246798d9701d649b62372bc53e7             2732 Packages.gz
+ dd3bdf1822df474e3372baf880e51364af4c35dfce576390b6895c0484fa603b7dfd63910db202ab2d279683e1bbebe6fb4ffc06d7a256736824441f1eff7ea0              202 Release
