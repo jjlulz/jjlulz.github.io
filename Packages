@@ -1,3 +1,38 @@
+Package: com.cureux.cc26
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: therealhoodboy
+Installed-Size: 1788
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 12.0), firmware (<< 13.0)
+Conflicts: com.dvntm.cc18
+Provides: com.cureux.cc26
+Filename: debs/CC26-iOS12.deb
+Size: 1193236
+MD5sum: 3d7fc60b65bd660589cc1d229d431628
+SHA1: 99a0c69d858d3156751d60e23306c7b0a387180d
+SHA256: a78568f28adf235c8f789afb3bdb0563002f72c8f07d17464ec52b8e45bf7f49
+Section: Tweaks
+Description: A sleek reimagination of Control Center.
+Author: therealhoodboy
+Icon: https://raw.githubusercontent.com/therealhoodboy/coreux/7cef61c0b96f05e285d17d030f9135c4e951e420/assets/tweak-icons/cc26.png
+Name: CC26
+
+Package: com.jjlulz.26extras
+Version: 0.1-release
+Architecture: iphoneos-arm
+Maintainer: jjlulz
+Installed-Size: 96
+Depends: mobilesubstrate, firmware (>= 12.0), firmware (<< 13.0)
+Filename: debs/com.jjlulz.26extras_0.1-release_iphoneos-arm.deb
+Size: 22518
+MD5sum: 483527ea3b31ee327d890002a93af03e
+SHA1: a8deb5d8a60121b0c4dd49ed9a2e84817aac50b9
+SHA256: a563ba733d741c1ffd8e65640c46256eeb6968f5814f2aa6247321aad67122e7
+Section: Tweaks
+Description: Liquid-glass style HUD, Control Center, tab bar and lock clock for iOS 12 (A8-friendly)
+Author: jjlulz
+Name: 26Extras
+
 Package: com.jjlulz.ampere
 Version: 1.0.0
 Architecture: iphoneos-arm
@@ -197,4 +232,21 @@ Section: Tweaks
 Description: Dynamic Island for iOS 12. Thank me later.
 Author: jxyra1n
 Name: 12Island
+
+Package: com.ngkhoi.26home.ios12port
+Version: 1.2.0-ios12.1
+Architecture: iphoneos-arm
+Maintainer: community port
+Installed-Size: 27592
+Depends: mobilesubstrate, preferenceloader, firmware (>= 12.0)
+Conflicts: com.ngkhoi.26home
+Filename: debs/com.ngkhoi.26home.ios12port_1.2.0-ios12.1_iphoneos-arm.deb
+Size: 26152202
+MD5sum: bc860f580d0f914db927d75263edb887
+SHA1: 65ea3cf3de47b15e5933e7c0dc2b989bb7f677a5
+SHA256: beeec7742da122babad47d39e132475f0d046ce93deb6cc4811d41cba1abb353
+Section: Tweaks
+Description: iOS 26 style icon customization (icons only) for iOS 12.
+Author: ngkhoi (original), iOS 12 port
+Name: 26Home (iOS 12)
 
