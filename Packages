@@ -266,20 +266,3 @@ Description: Dynamic Island for iOS 12. Thank me later.
 Author: jxyra1n
 Name: 12Island
 
-Package: com.ngkhoi.26home.ios12port
-Version: 1.2.0-ios12.1
-Architecture: iphoneos-arm
-Maintainer: community port
-Installed-Size: 27592
-Depends: mobilesubstrate, preferenceloader, firmware (>= 12.0)
-Conflicts: com.ngkhoi.26home
-Filename: debs/com.ngkhoi.26home.ios12port_1.2.0-ios12.1_iphoneos-arm.deb
-Size: 26152202
-MD5sum: bc860f580d0f914db927d75263edb887
-SHA1: 65ea3cf3de47b15e5933e7c0dc2b989bb7f677a5
-SHA256: beeec7742da122babad47d39e132475f0d046ce93deb6cc4811d41cba1abb353
-Section: Tweaks
-Description: iOS 26 style icon customization (icons only) for iOS 12.
-Author: ngkhoi (original), iOS 12 port
-Name: 26Home (iOS 12)
-
