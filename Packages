@@ -1,4 +1,4 @@
-Package: com.cureux.cc26
+Package: com.cureux.cc12
 Version: 1.0.2
 Architecture: iphoneos-arm
 Maintainer: therealhoodboy
@@ -7,15 +7,32 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 12.0), fi
 Conflicts: com.dvntm.cc18
 Provides: com.cureux.cc26
 Filename: debs/CC26-iOS12.deb
-Size: 1193236
-MD5sum: 3d7fc60b65bd660589cc1d229d431628
-SHA1: 99a0c69d858d3156751d60e23306c7b0a387180d
-SHA256: a78568f28adf235c8f789afb3bdb0563002f72c8f07d17464ec52b8e45bf7f49
+Size: 1193126
+MD5sum: 01d53744eac6586dd2c528a3527ec3c1
+SHA1: f368ca0c501322bd074576682e8b789edcced1e1
+SHA256: cb0e05e06d7e275d911bdf19f1e536011e9c5726c86ef09462b6c299e4ce604e
 Section: Tweaks
 Description: A sleek reimagination of Control Center.
-Author: therealhoodboy
+Author: jjlulz (iOS 12 port), therealhoodboy (original).
 Icon: https://raw.githubusercontent.com/therealhoodboy/coreux/7cef61c0b96f05e285d17d030f9135c4e951e420/assets/tweak-icons/cc26.png
-Name: CC26
+Name: CC12
+
+Package: com.jjlulz.12hoe
+Version: 1.2.0-ios12.1
+Architecture: iphoneos-arm
+Maintainer: jjlulz
+Installed-Size: 27592
+Depends: mobilesubstrate, preferenceloader, firmware (>= 12.0)
+Conflicts: com.ngkhoi.26home
+Filename: debs/com.jjlulz.12hoe_1.2.0-ios12.1_iphoneos-arm.deb
+Size: 26152176
+MD5sum: 7a9b289e1c51ec5ce816c8f77be0ed28
+SHA1: 898687f8b6cce78c00ea30f43215714a90ee70b6
+SHA256: ca86fbde69b67cedcc0903a1712d0e299bbb0a03a1991f5a0d5371ba6a1200b4
+Section: Tweaks
+Description: iOS 26 style icon customization (icons only) for iOS 12.
+Author: ngkhoi (original), jjlulz (iOS 12 port)
+Name: 12Hoe
 
 Package: com.jjlulz.26extras
 Version: 0.1-release
@@ -92,6 +109,23 @@ Size: 371506
 MD5sum: c1fe030e6ce4d106f753c597399ff826
 SHA1: f589b02db93909e64f28575f4e81b89e3b26d2bf
 SHA256: 175be868a1026c3c83c24cb01bcc386fd0e68b057ca4b5101d40b4a07de53841
+Section: Tweaks
+Description: Glass-style blur for the dock, folders and banners and some other stuff on iOS 12 (port of dylv's Liquid (Gl)ass)
+Author: jjlulz (iOS 12 port), dylv (original tweak)
+Icon: https://raw.githubusercontent.com/jjlulz/LiquidAhh/main/layout/Library/PreferenceLoader/Preferences/LiquidAss12Prefs@2x.png
+Name: Liquid (Gl)ass 12
+
+Package: com.jjlulz.liquidass12
+Version: 2.1.1
+Architecture: iphoneos-arm
+Maintainer: jjlulz
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 12.2), firmware (<< 13.0)
+Filename: debs/com.jjlulz.liquidass12_2.1.1_iphoneos-arm.deb
+Size: 125810
+MD5sum: d33392e181b2bca4616da86a9222e8dc
+SHA1: 8f2c7bbefb984646a79ff25a014ca4bd3f0207d3
+SHA256: 191b6a7ee40ec7b2c5a2000e00cbcf4b3dceaac5c535b3703b7608f59f1eae34
 Section: Tweaks
 Description: Glass-style blur for the dock, folders and banners and some other stuff on iOS 12 (port of dylv's Liquid (Gl)ass)
 Author: jjlulz (iOS 12 port), dylv (original tweak)
