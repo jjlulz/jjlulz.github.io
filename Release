@@ -6,24 +6,24 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: jjlulz's iOS 12 tweak remakes
-Date: Fri, 18 Dec 2026 22:10:06 +0000
+Date: Fri, 18 Dec 2026 22:14:01 +0000
 MD5Sum:
  378817b39e5cf81b37a0dcd6b02edddf             9291 Packages
  1f4bb421eb5f90ef5b44e36529b3ee40             2891 Packages.bz2
- f61267432a1a7bdcf61af535a7484f81             2793 Packages.gz
- b80d5dc44480b8d883b781df836e3e70              202 Release
+ 1f0c0086b0c43591022e4e1f2ab16625             2793 Packages.gz
+ 1af479df32027b03edfd98e7f31adf37              202 Release
 SHA1:
  6f49cbc714a9da6e1f96f283560dbf2e94c742a1             9291 Packages
  fea2159ccaf3cc3a085c4ca6206d8c08f2b99bdd             2891 Packages.bz2
- d11e940fe0dbc580767848035808392a3db16a58             2793 Packages.gz
- 4735d660aa562047b0e1187f708642e52f612bf8              202 Release
+ f01ac4efa5ae4037974777f1afefa36f303c2f93             2793 Packages.gz
+ 8acf8c6bcc7d3ac815ea500c04900d60f9542826              202 Release
 SHA256:
  c1e32c8ffb7908547c40123f3e2568574cb301ef7e40603ad3c9e2b4caf02cc2             9291 Packages
  1583d2e5dc65cda8e4a96f58c78b598cfbd7151f8f4ffef5066d4a0ef3defb80             2891 Packages.bz2
- ea2d38469cabfa93cecf42b1133ec7186c20951ef4832d2a5933aea921241494             2793 Packages.gz
- 9c46c5eba0e36b2bc4014309128f76a50bbfc4e08a005b599b9e6877bfa4b183              202 Release
+ 15079078d9cb274fb6151e8185b626be8521b8f1fb494768f72a897909518ccc             2793 Packages.gz
+ c66ca986244a6159443d4893a6af7b34d828ffbf973908c43d407aae68add896              202 Release
 SHA512:
  3ee4c95beca9b47fff616fe2947a97a2d95ea2939882ff8e79dc7a9af9bda8e4afcf9a8931c9f0aafdf9e303fdf1379e352f9552e0376578b4b3865064ad06c8             9291 Packages
  abecff2554a95ee24a564e9624eaff619b596734e6cf982a8b7fe64987f3d183bdf82f3af2e3ccf85eb041b298841b155d1f1069d5dffcbe24b304f0f85cdced             2891 Packages.bz2
- a3003e7b7a5572f64e8f52c0915e398c00b1ff3edeefbbe00f0b06de609a27ccb1e17b1333209d77d2c9a99e191000eab439cf9a7576a99fdcfd15e5861708dc             2793 Packages.gz
- b3a469290c794f332ac0cb95facfe596be2f5f5066652dde62f5fd6d59224a0c397d948c86d864d8ad47d1be4f15854369ac6d3a037d2f9f306b05e0fdb475a7              202 Release
+ 02286e4f28e8c9fe81ff99af39f330df5805167d6c7e8200fc6192d959d8d2daa94ddeaf9997dbdf29f4d110cf2dc65ab5e575796571a19eea47ed332f35f3ce             2793 Packages.gz
+ 291ec506a54b8dd041e781a46b449411ca4c5e4ebaa61da6cbddb5e60e52193bf7d9825d7fb28da9c575a78e0083fa2b4667dca232c477d1ca24926ebcada8f4              202 Release
