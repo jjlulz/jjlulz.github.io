@@ -7,10 +7,10 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 12.0), fi
 Conflicts: com.dvntm.cc18
 Provides: com.cureux.cc26
 Filename: debs/CC26-iOS12.deb
-Size: 1193126
-MD5sum: 01d53744eac6586dd2c528a3527ec3c1
-SHA1: f368ca0c501322bd074576682e8b789edcced1e1
-SHA256: cb0e05e06d7e275d911bdf19f1e536011e9c5726c86ef09462b6c299e4ce604e
+Size: 1193006
+MD5sum: 4017cd7a0fd01b8c0b343a13c314d130
+SHA1: 9c59675719ad631240b3f888c3e1ee14434052b2
+SHA256: 0723cdac9162dee805deb800eca219c5d3f9118a76627f0d9b32629e93345007
 Section: Tweaks
 Description: A sleek reimagination of Control Center.
 Author: jjlulz (iOS 12 port), therealhoodboy (original).
@@ -21,14 +21,14 @@ Package: com.jjlulz.12hoe
 Version: 1.2.0-ios12.1
 Architecture: iphoneos-arm
 Maintainer: jjlulz
-Installed-Size: 27592
+Installed-Size: 27596
 Depends: mobilesubstrate, preferenceloader, firmware (>= 12.0)
 Conflicts: com.ngkhoi.26home
 Filename: debs/com.jjlulz.12hoe_1.2.0-ios12.1_iphoneos-arm.deb
-Size: 26152176
-MD5sum: 7a9b289e1c51ec5ce816c8f77be0ed28
-SHA1: 898687f8b6cce78c00ea30f43215714a90ee70b6
-SHA256: ca86fbde69b67cedcc0903a1712d0e299bbb0a03a1991f5a0d5371ba6a1200b4
+Size: 26151548
+MD5sum: 5ae4cbf0177f2294a0e3ed0a2e86998a
+SHA1: c014b9c78768d442346c9ac796f23a1c663f8c82
+SHA256: 49b8d3288c80891b34b6dafefa06707d14520e961b4646f00df0299589e9ac26
 Section: Tweaks
 Description: iOS 26 style icon customization (icons only) for iOS 12.
 Author: ngkhoi (original), jjlulz (iOS 12 port)
