@@ -6,24 +6,24 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: jjlulz's iOS 12 tweak remakes
-Date: Fri, 18 Dec 2026 18:59:33 +0000
+Date: Fri, 18 Dec 2026 21:40:11 +0000
 MD5Sum:
- 307813462fab8dfe0db1168eb4e01b78             9916 Packages
- b4622c15464d81faf08534f00086943f             3080 Packages.bz2
- c615be6d3875a7077770cca139b07beb             3003 Packages.gz
- 4dfb6e2d5b0ca60e85fddacccc4daf5f              202 Release
+ 8281fff28dfc74b14636bee48285aedd             9917 Packages
+ ec57ca1b205a1455241edd66b57cc52d             3081 Packages.bz2
+ eea7803e91ab0f84801dcd046092c9cc             3006 Packages.gz
+ bd4c4b4c9bb78708e971e89157425359              202 Release
 SHA1:
- 1acb2ce19c3db333bb4baf3db05b5d7d8362c370             9916 Packages
- 544665723a4a5267f7962eba3cc7f37db836a2cf             3080 Packages.bz2
- 20cd7ab07e084aa5fcc89eb2094fb072fc0c99a0             3003 Packages.gz
- e4438fb0bbeffbb86d1271c9b0970f2ae7e2a092              202 Release
+ cb5672caea9aa4c8f6051b6bf807d0dff74e90ce             9917 Packages
+ 88e154d0d665fd9dad9447fb5c39eea9c1e1f95b             3081 Packages.bz2
+ 328aed5fb22feb70828ea32215d5161553369bf0             3006 Packages.gz
+ 7cd7cbb760a8f0f25a493137f831717cf667fde3              202 Release
 SHA256:
- d1c75052a882c750b1837dee6be2302117cf6f67eb7fa8dd720652df2aacd086             9916 Packages
- 02a8e889253db8189dd4e530a1e1e13012ddf51d34cdcc01a00f045255d88638             3080 Packages.bz2
- b5b7501cfc8800cf22bb9163487060a7283a2ef6df030acffec9e8c3ff529ed4             3003 Packages.gz
- 5b7c458310892dac8f3862a9b4262f77c5eebdb879d3c95ad665a34b0f7a3c1d              202 Release
+ eb70df1d537bbadf7b6a7fabe1b55fc70ff6e3b49e0d75d7f648ea8d5e78829d             9917 Packages
+ 2fa6cfd4f2fa6bac30f25405e4d46429768d65abddc5bf90e37edadc930a1ae2             3081 Packages.bz2
+ 31a1427fb8ce8edac42710f498f6f6f3096b5013f309102409909c7d24e7bb57             3006 Packages.gz
+ 8da0ea82ade1378a106f1a4212eba16ab938e1966c0b972bceed410988596464              202 Release
 SHA512:
- 0b35ba5044c71d57d8aa189949d1889cccd68d0a183ee817d2181985643f82e42121c900abcf31dc9babb9557fd3e531baf6e023d3e34e77e6efb31b7f437955             9916 Packages
- e3656f14a8989b4c50c6cdc5c9dabd11c63bb1d6fb58d4d7628d894671c2687099d24df26acb56e3f4fc22369e30b2edabc5a805e17c5cf4db95c3e8f1191675             3080 Packages.bz2
- 2f7de0f0393079faaa546cece834b5e514ebd762b9633b29a0fd0203182fd1d64f7384ab22a043c1a922c773f5ca2edfe36a0803a6cc19ac177261ac4cbc0b95             3003 Packages.gz
- 6d5d6ca2f8dce32b6fe813e1ffdbda7e2ca77a081e4f85d1588c60e5e4a039f17f2444b404b19135a92f7c7e64eb0f5360446e60f5e513de087aad0545be372a              202 Release
+ 6d8493d0b1d08c7711e9b626204ee5f3a68748ac1aeb1831a97ab9137b29aa856355996af8fa58ac2541807348cecd9b4d0312d7d67b94b4aea9f059c6473158             9917 Packages
+ 37c8244ae258bae606dc0b84279852ed97ec519bb8640a152f2b7994ea3848cddbff877d37ee5b99b272ad7c2335874d9481d062783f7e7539e72ee307952b62             3081 Packages.bz2
+ 7218cf6a03f1664af3be7be32ad057d5b851133750afd02cc07eb47e797560b372cad64a9fca674de4ce22f5b0e955f312d12ea1a66e8cdf32010fb02e422513             3006 Packages.gz
+ 68d6d7f6dc1296a73617c64d42ae48618d169ed991660dc4f4aa9aca9e7c14b67722cd8a0b9e1db178ed762d971d369e4be313006f5a76cc10728e99fc8a1186              202 Release
