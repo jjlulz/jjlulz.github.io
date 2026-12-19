@@ -132,6 +132,23 @@ Author: jjlulz (iOS 12 port), dylv (original tweak)
 Icon: https://raw.githubusercontent.com/jjlulz/LiquidAhh/main/layout/Library/PreferenceLoader/Preferences/LiquidAss12Prefs@2x.png
 Name: Liquid (Gl)ass 12
 
+Package: com.jjlulz.liquidass12
+Version: 2.1.2
+Architecture: iphoneos-arm
+Maintainer: jjlulz
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 12.2), firmware (<< 13.0)
+Filename: debs/com.jjlulz.liquidass12_2.1.2_iphoneos-arm.deb
+Size: 125966
+MD5sum: 3955736b341974dd0ad1268b3f1efe5d
+SHA1: e8beb9a0787a08cd441fdf46aee80138db98d3aa
+SHA256: 4900733046989fb7cc4c347604fac3b9113a904ef8b1fbede631cd50c9961fa4
+Section: Tweaks
+Description: Glass-style blur for the dock, folders and banners and some other stuff on iOS 12 (port of dylv's Liquid (Gl)ass)
+Author: jjlulz (iOS 12 port), dylv (original tweak)
+Icon: https://raw.githubusercontent.com/jjlulz/LiquidAhh/main/layout/Library/PreferenceLoader/Preferences/LiquidAss12Prefs@2x.png
+Name: Liquid (Gl)ass 12
+
 Package: com.jjlulz.signalbars
 Version: 1.0.0
 Architecture: iphoneos-arm
